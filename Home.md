@@ -1,4 +1,3 @@
-Welcome to the Sharep wiki!
 from pathlib import Path
 
 html = r'''<!DOCTYPE html>
